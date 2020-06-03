@@ -177,6 +177,8 @@ Las entidades que se verán involucradas en la aplicación web son:
   **Quiero** poder filtrar reuniones por un atributo concreto  
   **Para** poder encontrar fácilmente una que me interese
 
+Se ha incluido que en la pantalla de búsqueda aparezca una cita aleatoria
+
 |Escenario positivo|Escenario negativo|
 |-|-|
 |Dado el usuario ferromrio y que hay una reunión en el sistema del libro *El nombre del viento*, cuando ferromrio selecciona buscar por título de libro e introduce *El nombre del viento*, entonces el sistema le mostrará los detalles de esa reunión|Dado el usuario ferromrio y que hay una reunión en el sistema del libro *El temor de un hombre sabio*, cuando ferromrio selecciona buscar por título de libro e introduce *El temor de un hombre sabio*, entonces el sistema le indicará que no dispone de ninguna reunión que se adecúe a la búsqueda|
@@ -187,6 +189,8 @@ Las entidades que se verán involucradas en la aplicación web son:
   **Como** usuario  
   **Quiero** poder filtrar los libros por un atributo concreto  
   **Para** encontrar con mayor facilidad los libros que quiero
+
+Se ha incluido que en la pantalla de búsqueda aparezca un poema aleatorio.
 
 |Escenario positivo|Escenario negativo|
 |-|-|
